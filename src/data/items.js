@@ -154,6 +154,7 @@ export const CATEGORIES = [
       { id: 'myomyo-11', name: '보따리상인 묘묘', point: 3000, unit: '11개', itemId: 5450000 },
       { id: 'ap-reset', name: 'AP초기화', point: 12000, itemId: 5050100 },
       { id: 'sp-reset', name: 'SP초기화', point: 9750, itemId: 5051001 },
+      { id: 'character-slot', name: '캐릭터 슬롯 쿠폰', point: 9900, itemId: 5430000 },
       { id: 'slot-expand', name: '선택 슬롯 4칸 확장권', point: 3750, itemId: 3801189 },
       {
         id: 'slot-expand-6',
